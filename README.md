@@ -140,8 +140,8 @@ types in one table. Change nothing else.
 
 **7. Let the agent write a first configuration.** The ROS graph tells the
 agent which topics exist and what types they have. It can't know speed
-limits, units or image sizes, so the prompt gives them. That's the part only
-someone who knows the robot can fill in.
+limits, units or image sizes, so the prompt gives them: only someone who
+knows the robot can fill those in.
 
 ```text
 Write a draft fleetless.yaml for the robot turtle with exactly these
@@ -344,8 +344,8 @@ place to start:
 If something is refused, paste the error into the chat. The agent can read
 the docs and the robot's configuration and usually works out why.
 
-Over the whole workshop nobody wrote a server, a database or a login. All of
-that came from Fleetless.
+Over the whole workshop nobody wrote a server, a database or a login;
+Fleetless brought all three.
 
 ## 🧹 Afterwards
 
